@@ -1,0 +1,205 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ------------------ Estilos Gerais ------------------ */
+
+.botao {
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 8px 0;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  opacity: 0.85;
+}
+
+/* Botões específicos */
+.botao.whatsapp {
+  background-color: #25D366; /* verde oficial */
+}
+
+.botao.instagram {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+/* ------------------ Cabeçalho e Navegação ------------------ */
+
+header {
+  width: 100%;
+  padding: 20px 50px; /* Adicionado padding para os lados */
+  position: absolute; /* Para ficar sobre a seção hero */
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin: 0 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+nav a:hover {
+  color: #ff69b4;
+}
+
+/* ------------------ Seção Hero (Introdução) ------------------ */
+
+#hero {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white; /* Cor do texto padrão */
+  /* CÓDIGO DO FUNDO */
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../imagens/image.jpg') no-repeat center center/cover;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  font-size: 3.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.hero-content p {
+  font-size: 1.5em;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.botao-hero {
+  display: inline-block;
+  background-color: #ff69b4;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1.2em;
+  transition: background-color 0.3s ease;
+}
+
+.botao-hero:hover {
+  background-color: #e04a99;
+}
+
+/* ------------------ Outras Seções ------------------ */
+
+#servicos, #sobre, #contato {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#servicos .card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 10px;
+  max-width: 400px;
+}
+
+.foto-sobre {
+  max-width: 200px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+#contato form {
+  max-width: 400px;
+  margin: auto;
+  text-align: left;
+}
+
+#contato input, #contato textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+#contato button {
+  background: #e75480;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#contato button:hover {
+  background: #c94f6a;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f3cce7;
+  margin-top: 40px;
+}
+/* ------------------ Animações ------------------ */
+
+/* Animação para os elementos aparecerem suavemente */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Classe que aplica a animação */
+.animar-entrada {
+  opacity: 0; /* Começa com opacidade 0 */
+  animation: fadeIn 1.2s forwards; /* Aplica a animação 'fadeIn' */
+}
